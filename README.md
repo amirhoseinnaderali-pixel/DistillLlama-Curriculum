@@ -1,16 +1,6 @@
-# 🎓 Curriculum Fine-tuning with LoRA & Knowledge Distillation
+# Curriculum fine-tuning for programming and debugging
 
-## 💭 Motivation
-
-**Why am I doing this?** My goal is to elevate a small model to a high level of coding proficiency. 
-
-I want to take it by the hand, like guiding a child, and slowly walk it through the world of code—step by step, building understanding gradually.
-
-With **knowledge distillation**, it's like hiring a private tutor for the model. The teacher's expertise accelerates the learning process, helping the student model progress faster and reach higher levels of performance than it could achieve alone.
-
----
-
-A comprehensive Google Colab notebook for fine-tuning large language models using a **4-stage curriculum learning approach** with LoRA (Low-Rank Adaptation) and optional **knowledge distillation** from powerful teacher models.
+This notebook organises LoRA training into four stages covering instruction following, programming problems, debugging and Magicoder-Evol examples. Using a previously distilled checkpoint and training with a teacher are separate choices. The latter depends on the optional distillation configuration.
 
 ## ✨ Features
 
